@@ -1,0 +1,2 @@
+Bem-vindo ao Piseiro-RPG!
+  Eu produzi um jogo RPG de tabuleiro de mundo livre, onde você pode criar bases, batalhar contra seus amigos, dominar territórios e fazer aliados.  Neste jogo seu objetivo é dominar mais territórios e conquistar a pedra filosofal.
